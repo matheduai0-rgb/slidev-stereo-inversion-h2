@@ -116,6 +116,13 @@
   font-size: 0.84em;
 }
 
+/* sentence number in prose proofs */
+.sn {
+  color: var(--accent);
+  font-weight: 700;
+  font-size: 0.84em;
+}
+
 .qed {
   color: var(--accent);
   font-weight: bold;
