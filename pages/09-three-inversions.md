@@ -14,11 +14,12 @@
 
 <div v-click class="proof-box">
 
-**Bukti — Tahap I (Normalisasi ke Sumbu-$y$):**
-
-1. Misalkan $\Gamma$ garis vertikal atau lingkaran berpusat di sumbu-$x$ melalui $p_1, p_2$. Ada $\phi \in \operatorname{Iso}(\mathbb{H}^2)$ dengan $\phi(\Gamma) = \text{sumbu-}y$ <span class="just">(Justifikasi: Lemma 4.8)</span>.
-2. $\phi(H_{p_1,p_2}) = H_{\phi(p_1),\phi(p_2)}$; karena $\phi(p_1), \phi(p_2)$ pada sumbu-$y$, bisektor ini adalah **setengah lingkaran berpusat di $0$** <span class="just">(Justifikasi: Simetri Sumbu-$y$ & Teorema 4.16)</span>.
-3. Pilih $q_1 = (a, b)$, $q_2 = (-a, b)$ ($a > 0$) pada setengah lingkaran itu. Maka $H_{q_1,q_2} = \text{sumbu-}y = \phi(\Gamma)$, sehingga $\phi^{-1}(q_1), \phi^{-1}(q_2) \in H_{p_1,p_2}$ dan $H_{\phi^{-1}(q_1),\phi^{-1}(q_2)} = \Gamma$ <span class="just">(Justifikasi: Proposisi 4.14 & Invariansi Isometri)</span>.
+**Bukti — Tahap I (Normalisasi ke Sumbu-$y$).** <span class="sn">(1)</span>&nbsp;Misalkan $\Gamma$ garis vertikal atau lingkaran berpusat di sumbu-$x$ yang melalui $p_1, p_2$; menurut Lemma 4.8 ada $\phi \in \operatorname{Iso}(\mathbb{H}^2)$ dengan $\phi(\Gamma) = \text{sumbu-}y$.
+<span class="sn">(2)</span>&nbsp;Karena $\phi$ mengawetkan jarak, $\phi(H_{p_1,p_2}) = H_{\phi(p_1),\phi(p_2)}$.
+<span class="sn">(3)</span>&nbsp;Menurut Teorema 4.16, bisektor ini garis vertikal atau lingkaran berpusat di sumbu-$x$, dan ia simetris terhadap sumbu-$y$ karena refleksi $\bar r(x,y) = (-x,y)$ menetapkan $\phi(p_1)$ dan $\phi(p_2)$.
+<span class="sn">(4)</span>&nbsp;Bisektor ini bukan sumbu-$y$, sebab $\phi(p_1) \in \text{sumbu-}y$ tidak berjarak sama ke $\phi(p_1)$ dan $\phi(p_2)$; jadi ia **setengah lingkaran berpusat di $0$**.
+<span class="sn">(5)</span>&nbsp;Pilih $q_1 = (a, b)$ dan $q_2 = (-a, b)$ dengan $a > 0$ pada setengah lingkaran itu; menurut Proposisi 4.14, $H_{q_1,q_2} = \text{sumbu-}y = \phi(\Gamma)$.
+<span class="sn">(6)</span>&nbsp;Dengan menerapkan isometri $\phi^{-1}$ diperoleh $\phi^{-1}(q_1), \phi^{-1}(q_2) \in H_{p_1,p_2}$ dan $H_{\phi^{-1}(q_1),\phi^{-1}(q_2)} = \Gamma$.
 
 </div>
 
@@ -32,15 +33,17 @@
 
 <div class="proof-box">
 
-**Tahap II (menunjukkan $p := I_{H_{p_1,p_2}}(p_1) = p_2$)**, tulis $I = I_{H_{p_1,p_2}}$:
+**Tahap II (menunjukkan $p := I(p_1) = p_2$ dengan $I = I_{H_{p_1,p_2}}$).** <span class="sn">(7)</span>&nbsp;Menurut Teorema 4.16 dan 4.4, $I$ isometri, dengan $I^2 = \mathrm{id}$ dan $\operatorname{Fix}(I) = H_{p_1,p_2}$.
+<span class="sn">(8)</span>&nbsp;Menurut Definisi 4.13, $p_1 \notin H_{p_1,p_2}$, jadi $p \neq p_1$.
+<span class="sn">(9)</span>&nbsp;Refleksi terhadap sumbu-$y$ menukar $q_1, q_2$ dan menetapkan $\phi p_1$, jadi $d(q_1, \phi p_1) = d(q_2, \phi p_1)$.
+<span class="sn">(10)</span>&nbsp;Karena $I$ menetapkan $\phi^{-1}q_1$ dan $\phi^{-1}q_2$ menurut (6), dari (9) diperoleh
 
-4. $p_1 \notin H_{p_1,p_2} = \operatorname{Fix}(I)$, jadi $p \neq p_1$ <span class="just">(Justifikasi: Definisi 4.13)</span>.
-5. $\phi^{-1}(q_i)$ difiksasi $I$ dan $q_1, q_2$ simetris terhadap sumbu-$y$ (tempat $\phi(p_1)$):
-   $$d(\phi^{-1}q_1, p) = d(\phi^{-1}q_1, p_1) = d(q_1, \phi p_1) = d(q_2, \phi p_1) = d(\phi^{-1}q_2, p)$$
-   <span class="just">(Justifikasi: Teorema 4.4, $I^2 = \mathrm{id}$, Simetri)</span>.
-6. Jadi $p \in H_{\phi^{-1}q_1, \phi^{-1}q_2} = \Gamma$, sehingga $\phi(p)$ pada sumbu-$y$ <span class="just">(Justifikasi: Definisi 4.13 & Langkah 3)</span>.
-7. Untuk $q = \text{sumbu-}y \cap H_{\phi p_1, \phi p_2}$: $d(q, \phi p) = d(q, \phi p_1) = d(q, \phi p_2)$ <span class="just">(Justifikasi: Isometri $\phi, I$)</span>.
-8. Tiga titik $\phi p, \phi p_1, \phi p_2$ pada sumbu-$y$ berjarak sama ke $q$: $\phi p \in \{\phi p_1, \phi p_2\}$; karena $p \neq p_1$, $p = p_2$ <span class="just">(Justifikasi: Bijektivitas $\phi$)</span>. <span class="qed">∎</span>
+$$d(\phi^{-1}q_1, p) = d(\phi^{-1}q_1, p_1) = d(q_1, \phi p_1) = d(q_2, \phi p_1) = d(\phi^{-1}q_2, p).$$
+
+<span class="sn">(11)</span>&nbsp;Jadi $p \in H_{\phi^{-1}q_1, \phi^{-1}q_2} = \Gamma$ menurut Definisi 4.13 dan (6), sehingga $\phi p$ terletak pada sumbu-$y$.
+<span class="sn">(12)</span>&nbsp;Misalkan $q$ titik potong sumbu-$y$ dengan $H_{\phi p_1, \phi p_2}$; karena $I$ menetapkan $\phi^{-1}q \in H_{p_1,p_2}$, berlaku $d(q, \phi p) = d(q, \phi p_1) = d(q, \phi p_2)$.
+<span class="sn">(13)</span>&nbsp;Pada sumbu-$y$ hanya ada dua titik yang berjarak $d(q, \phi p_1) > 0$ dari $q$ (Definisi 4.10), jadi $\phi p \in \{\phi p_1, \phi p_2\}$.
+<span class="sn">(14)</span>&nbsp;Karena $\phi$ bijektif dan $p \neq p_1$ menurut (8), $p = p_2$. <span class="qed">∎</span>
 
 </div>
 
@@ -68,7 +71,10 @@
 
 **Lemma 4.18 (Pelestarian Ketidaksegarisan).** Setiap $\phi \in \operatorname{Iso}(\mathbb{H}^2)$ memetakan tiga titik tak segaris ke tiga titik tak segaris.
 
-- **Bukti RAA:** andaikan $\phi(p_i) \in H_{p,q}$ ($i = 1,2,3$). Maka $d(p, \phi p_i) = d(q, \phi p_i)$, sehingga $d(\phi^{-1}p, p_i) = d(\phi^{-1}q, p_i)$, yakni $p_1, p_2, p_3 \in H_{\phi^{-1}p, \phi^{-1}q}$ (segaris): kontradiksi. <span class="qed">∎</span>
+**Bukti (RAA).** <span class="sn">(1)</span>&nbsp;Misalkan $p_1, p_2, p_3$ tak segaris, dan andaikan $\phi(p_1), \phi(p_2), \phi(p_3) \in H_{p,q}$ dengan $p \neq q$.
+<span class="sn">(2)</span>&nbsp;Menurut Definisi 4.13, $d(p, \phi p_i) = d(q, \phi p_i)$ untuk $i = 1, 2, 3$.
+<span class="sn">(3)</span>&nbsp;Karena $\phi^{-1}$ isometri, $d(\phi^{-1}p, p_i) = d(\phi^{-1}q, p_i)$.
+<span class="sn">(4)</span>&nbsp;Karena $\phi^{-1}p \neq \phi^{-1}q$, ketiga titik $p_i$ terletak pada $H_{\phi^{-1}p, \phi^{-1}q}$, yakni segaris: kontradiksi. <span class="qed">∎</span>
 
 </div>
 
@@ -76,9 +82,11 @@
 
 **Teorema 4.19 (Tiga Titik untuk $\mathbb{H}^2$).** Jika $\phi, \psi \in \operatorname{Iso}(\mathbb{H}^2)$ berimpit pada tiga titik tak segaris $p_1, p_2, p_3$, maka $\phi = \psi$.
 
-1. $\phi(p_1), \phi(p_2), \phi(p_3)$ tak segaris <span class="just">(Justifikasi: Lemma 4.18)</span>.
-2. **RAA:** andaikan $\phi(p) \neq \psi(p)$ untuk suatu $p$; bentuk $H = H_{\phi(p), \psi(p)}$ <span class="just">(Justifikasi: Aturan 2 & Definisi 4.13)</span>.
-3. $d(\phi p, \phi p_i) = d(p, p_i) = d(\psi p, \psi p_i) = d(\psi p, \phi p_i)$, jadi $\phi(p_i) \in H$ (segaris): kontradiksi dengan Langkah 1 <span class="just">(Justifikasi: Kesimpulan RAA)</span>. <span class="qed">∎</span>
+**Bukti (RAA).** <span class="sn">(1)</span>&nbsp;Menurut Lemma 4.18, $\phi(p_1), \phi(p_2), \phi(p_3)$ tak segaris.
+<span class="sn">(2)</span>&nbsp;Andaikan $\phi(p) \neq \psi(p)$ untuk suatu $p$, dan misalkan $H = H_{\phi(p), \psi(p)}$ (Definisi 4.13).
+<span class="sn">(3)</span>&nbsp;Karena $\phi, \psi$ isometri dan $\phi(p_i) = \psi(p_i)$, berlaku $d(\phi p, \phi p_i) = d(p, p_i) = d(\psi p, \psi p_i) = d(\psi p, \phi p_i)$ untuk $i = 1, 2, 3$.
+<span class="sn">(4)</span>&nbsp;Jadi $\phi(p_1), \phi(p_2), \phi(p_3) \in H$ segaris, bertentangan dengan (1).
+<span class="sn">(5)</span>&nbsp;Maka $\phi = \psi$. <span class="qed">∎</span>
 
 </div>
 
@@ -109,19 +117,20 @@
 
 **Teorema 4.20 (Tiga Inversi untuk Bidang Hiperbolik — Lee).** **Hipotesis $H$:** $\phi \in \operatorname{Iso}(\mathbb{H}^2)$. **Kesimpulan $C$:** $\phi$ adalah komposisi **paling banyak tiga inversi** pada garis hiperbolik.
 
-Pilih tiga titik tak segaris $p_1, p_2, p_3$ dan bagi kasus menurut banyaknya $p_i$ dengan $\phi(p_i) = p_i$ (Aturan 10 & 11 Greenberg).
-
 </div>
 
 <div v-click class="proof-box">
 
-- **Kasus 1 (ketiganya tetap):** dengan $\psi = \mathrm{id}$, $\phi = \mathrm{id}$ (**0 inversi**) <span class="just">(Justifikasi: Teorema 4.19)</span>.
-- **Kasus 2 ($\phi(p_1) = p_1$, $\phi(p_2) = p_2$, $\phi(p_3) \neq p_3$):**
-  1. $H = H_{p_3, \phi(p_3)}$ dan $I_H \in \operatorname{Iso}(\mathbb{H}^2)$ <span class="just">(Justifikasi: Teorema 4.16 & 4.4)</span>.
-  2. $d(p_3, p_i) = d(\phi p_3, \phi p_i) = d(\phi p_3, p_i)$, jadi $p_1, p_2 \in H$ <span class="just">(Justifikasi: Definisi 4.13)</span>.
-  3. $\psi = I_H \circ \phi$ memfiksasi $p_1, p_2$ (keduanya di $H = \operatorname{Fix}(I_H)$) <span class="just">(Justifikasi: Langkah 2)</span>.
-  4. $\psi(p_3) = I_H(\phi(p_3)) = p_3$ <span class="just">(Justifikasi: Lemma 4.17)</span>.
-  5. $\psi = \mathrm{id}$, sehingga $\phi = I_H^{-1} = I_H$ (**1 inversi**) <span class="just">(Justifikasi: Teorema 4.19 & Involusi)</span>.
+**Bukti.** <span class="sn">(1)</span>&nbsp;Pilih tiga titik tak segaris $p_1, p_2, p_3$, misalnya $(0,1), (0,2), (1,1)$: menurut Teorema 4.16, satu-satunya garis hiperbolik yang memuat $(0,1)$ dan $(0,2)$ adalah sumbu-$y$, yang tidak memuat $(1,1)$.
+<span class="sn">(2)</span>&nbsp;Bagi kasus menurut banyaknya $p_i$ dengan $\phi(p_i) = p_i$; bila perlu, tukar indeksnya.
+
+**Kasus 1 (ketiganya tetap).** <span class="sn">(3)</span>&nbsp;Isometri $\phi$ berimpit dengan $\mathrm{id}$ pada tiga titik tak segaris, sehingga $\phi = \mathrm{id}$ menurut Teorema 4.19 (**0 inversi**).
+
+**Kasus 2 ($\phi(p_1) = p_1$, $\phi(p_2) = p_2$, $\phi(p_3) \neq p_3$).** <span class="sn">(4)</span>&nbsp;Misalkan $H = H_{p_3, \phi(p_3)}$; menurut Teorema 4.16 dan 4.4, $I_H \in \operatorname{Iso}(\mathbb{H}^2)$.
+<span class="sn">(5)</span>&nbsp;Untuk $i = 1, 2$ berlaku $d(p_3, p_i) = d(\phi p_3, \phi p_i) = d(\phi p_3, p_i)$, jadi $p_1, p_2 \in H$ menurut Definisi 4.13.
+<span class="sn">(6)</span>&nbsp;Karena $\operatorname{Fix}(I_H) = H$, dari (5) isometri $\psi = I_H \circ \phi$ menetapkan $p_1$ dan $p_2$.
+<span class="sn">(7)</span>&nbsp;Menurut Lemma 4.17, $\psi(p_3) = I_H(\phi(p_3)) = p_3$.
+<span class="sn">(8)</span>&nbsp;Jadi $\psi = \mathrm{id}$ menurut Teorema 4.19, dan karena $I_H$ involusi, $\phi = I_H^{-1} = I_H$ (**1 inversi**).
 
 </div>
 
@@ -135,13 +144,14 @@ Pilih tiga titik tak segaris $p_1, p_2, p_3$ dan bagi kasus menurut banyaknya $p
 
 <div class="proof-box">
 
-- **Kasus 3 ($\phi(p_1) = p_1$ saja):**
-  1. $d(p_2, p_1) = d(\phi p_2, p_1)$, jadi $p_1 \in M = H_{p_2, \phi(p_2)}$ <span class="just">(Justifikasi: Definisi 4.13)</span>.
-  2. $\phi' = I_M \circ \phi$ memfiksasi $p_1$ ($p_1 \in M$) dan $p_2$ <span class="just">(Justifikasi: Lemma 4.17)</span>.
-  3. Kasus 1 atau 2: $\phi' = \mathrm{id}$ atau $I_H$, jadi $\phi = I_M$ atau $I_M \circ I_H$.
-- **Kasus 4 (tak ada titik tetap):**
-  1. $N = H_{p_1, \phi(p_1)}$, $\phi'' = I_N \circ \phi$ memfiksasi $p_1$ <span class="just">(Justifikasi: Lemma 4.17)</span>.
-  2. Kasus 1–3: $\phi = I_N$, $I_N \circ I_M$, atau $I_N \circ I_M \circ I_H$ (**paling banyak 3**). <span class="qed">∎</span>
+**Kasus 3 ($\phi(p_1) = p_1$ saja).** <span class="sn">(9)</span>&nbsp;Misalkan $M = H_{p_2, \phi(p_2)}$.
+<span class="sn">(10)</span>&nbsp;Karena $d(p_2, p_1) = d(\phi p_2, \phi p_1) = d(\phi p_2, p_1)$, berlaku $p_1 \in M$ menurut Definisi 4.13.
+<span class="sn">(11)</span>&nbsp;Isometri $\phi' = I_M \circ \phi$ menetapkan $p_1$ karena $p_1 \in M$, dan menetapkan $p_2$ menurut Lemma 4.17.
+<span class="sn">(12)</span>&nbsp;Menurut Kasus 1 atau 2, $\phi' = \mathrm{id}$ atau $\phi' = I_H$ untuk suatu garis hiperbolik $H$, jadi $\phi = I_M$ atau $\phi = I_M \circ I_H$ (**paling banyak 2**).
+
+**Kasus 4 (tak ada $p_i$ yang tetap).** <span class="sn">(13)</span>&nbsp;Misalkan $N = H_{p_1, \phi(p_1)}$; menurut Lemma 4.17, $\phi'' = I_N \circ \phi$ menetapkan $p_1$.
+<span class="sn">(14)</span>&nbsp;Menurut Kasus 1–3, $\phi''$ adalah komposisi paling banyak dua inversi.
+<span class="sn">(15)</span>&nbsp;Jadi $\phi = I_N \circ \phi''$ adalah $I_N$, $I_N \circ I_H$, $I_N \circ I_M$, atau $I_N \circ I_M \circ I_H$ (**paling banyak 3**). <span class="qed">∎</span>
 
 </div>
 
@@ -163,7 +173,9 @@ Pilih tiga titik tak segaris $p_1, p_2, p_3$ dan bagi kasus menurut banyaknya $p
 
 **Akibat 4.21 (Setiap Isometri Hiperbolik Mengawetkan Sudut — Lee).** Setiap $\phi \in \operatorname{Iso}(\mathbb{H}^2)$ mengawetkan sudut antara kurva mulus di $\mathbb{H}^2$.
 
-- **Bukti:** $\phi$ komposisi $\le 3$ inversi (Teorema 4.20); setiap $I_C$ mengawetkan sudut (Akibat 3.12(b), bersandar pada Teorema 3.5 yang dikutip); komposisi pengawet sudut mengawetkan sudut. <span class="qed">∎</span>
+**Bukti.** <span class="sn">(1)</span>&nbsp;Menurut Teorema 4.20, $\phi$ adalah komposisi paling banyak tiga inversi pada garis hiperbolik.
+<span class="sn">(2)</span>&nbsp;Setiap inversi $I_C$ mengawetkan sudut menurut Akibat 3.12(b), yang bersandar pada Teorema 3.5 (dikutip).
+<span class="sn">(3)</span>&nbsp;Komposisi peta pengawet sudut mengawetkan sudut, jadi $\phi$ mengawetkan sudut. <span class="qed">∎</span>
 
 </div>
 
@@ -178,7 +190,11 @@ Pilih tiga titik tak segaris $p_1, p_2, p_3$ dan bagi kasus menurut banyaknya $p
 
 <div v-click class="proof-box">
 
-**Rumus Konjugasi $\phi \circ I_H \circ \phi^{-1} = I_{\phi(H)}$ (Latihan 4.6b).** Untuk $H = H_{p_1,p_2}$, $\phi(H) = H_{\phi p_1, \phi p_2}$. Isometri $\psi = \phi \circ I_H \circ \phi^{-1}$ memfiksasi setiap titik $\phi(H)$ (Kasus 2 Teorema 4.20) tetapi mempertukarkan $\phi p_1 \leftrightarrow \phi p_2$, sehingga $\psi \neq \mathrm{id}$ dan $\psi = I_{\phi(H)}$.
+**Rumus Konjugasi $\phi \circ I_H \circ \phi^{-1} = I_{\phi(H)}$ (Latihan 4.6b).** <span class="sn">(1)</span>&nbsp;Misalkan $H = H_{p_1,p_2}$; karena $\phi$ isometri, $\phi(H) = H_{\phi p_1, \phi p_2}$.
+<span class="sn">(2)</span>&nbsp;Isometri $\psi = \phi \circ I_H \circ \phi^{-1}$ menetapkan setiap titik $\phi(H)$, karena $I_H$ menetapkan setiap titik $H$.
+<span class="sn">(3)</span>&nbsp;Menurut Lemma 4.17, $\psi(\phi p_1) = \phi(I_H(p_1)) = \phi p_2 \neq \phi p_1$.
+<span class="sn">(4)</span>&nbsp;Dua titik berbeda pada $\phi(H)$ bersama $\phi p_1 \notin \phi(H)$ tak segaris, karena hanya satu garis hiperbolik melalui kedua titik itu.
+<span class="sn">(5)</span>&nbsp;Jadi Kasus 2 Teorema 4.20 memberikan $\psi = I_{H_{\phi p_1, \phi p_2}} = I_{\phi(H)}$. <span class="qed">∎</span>
 
 </div>
 
@@ -188,10 +204,19 @@ Pilih tiga titik tak segaris $p_1, p_2, p_3$ dan bagi kasus menurut banyaknya $p
 
 <div class="proof-box">
 
-1. **Translasi horizontal $t_{(a,0)}(x, y) = (x + a, y)$:** untuk $L_1: x = 0$ dan $L_2: x = a/2$,
-   $$(\bar r_{L_2} \circ \bar r_{L_1})(x, y) = \bar r_{L_2}(-x, y) = (x + a, y) = t_{(a,0)}(x, y).$$
-2. **Dilatasi $d_r(p) = rp$ ($r > 0$):** untuk $C_1 = C_{0,1}$ dan $C_2 = C_{0,\sqrt r}$,
-   $$(I_{C_2} \circ I_{C_1})(p) = I_{C_2}\!\left(\frac{p}{|p|^2}\right) = \frac{(\sqrt r)^2}{\left|p/|p|^2\right|^2}\,\frac{p}{|p|^2} = r|p|^2\,\frac{p}{|p|^2} = rp = d_r(p).$$
+**Translasi horizontal.** <span class="sn">(1)</span>&nbsp;Untuk $t_{(a,0)}(x, y) = (x + a, y)$, ambil garis $L_1: x = 0$ dan $L_2: x = a/2$.
+<span class="sn">(2)</span>&nbsp;Maka untuk setiap $(x, y) \in \mathbb{H}^2$ berlaku
+
+$$(\bar r_{L_2} \circ \bar r_{L_1})(x, y) = \bar r_{L_2}(-x, y) = (x + a, y) = t_{(a,0)}(x, y).$$
+
+<span class="sn">(3)</span>&nbsp;Jadi $t_{(a,0)} = \bar r_{L_2} \circ \bar r_{L_1}$.
+
+**Dilatasi.** <span class="sn">(4)</span>&nbsp;Untuk $d_r(p) = rp$ dengan $r > 0$, ambil lingkaran $C_1 = C_{0,1}$ dan $C_2 = C_{0,\sqrt r}$.
+<span class="sn">(5)</span>&nbsp;Maka untuk setiap $p \in \mathbb{H}^2$ berlaku
+
+$$(I_{C_2} \circ I_{C_1})(p) = I_{C_2}\!\left(\frac{p}{|p|^2}\right) = \frac{(\sqrt r)^2}{\left|p/|p|^2\right|^2}\,\frac{p}{|p|^2} = r|p|^2\,\frac{p}{|p|^2} = rp = d_r(p).$$
+
+<span class="sn">(6)</span>&nbsp;Jadi $d_r = I_{C_2} \circ I_{C_1}$.
 
 </div>
 
