@@ -50,7 +50,7 @@ $$H_{p_1,p_2} = \{\, p \in \mathbb{H}^2 \mid d_{\mathbb{H}^2}(p, p_1) = d_{\math
 
 <div v-click class="proof-box">
 
-**Bukti Bagian I ($L \subset H_{p_1,p_2}$ — Aturan Logika 1 Greenberg).** <span class="sn">(1)</span>&nbsp;Misalkan $\bar r_L(x, y) = (-x, y)$ adalah refleksi pada garis vertikal $L$ (sumbu-$y$).
+**Bukti Bagian I ($L \subset H_{p_1,p_2}$).** <span class="sn">(1)</span>&nbsp;Misalkan $\bar r_L(x, y) = (-x, y)$ adalah refleksi pada garis vertikal $L$ (sumbu-$y$).
 <span class="sn">(2)</span>&nbsp;Menurut Contoh 4.2, $\bar r_L \in \operatorname{Iso}(\mathbb{H}^2)$, dan menurut hipotesis $H$ berlaku $\bar r_L(p_1) = (a, b) = p_2$.
 <span class="sn">(3)</span>&nbsp;Ambil sebarang $p = (0, y) \in L$; titik ini tetap di bawah refleksi, yakni $\bar r_L(p) = p$.
 <span class="sn">(4)</span>&nbsp;Karena isometri mengawetkan jarak, dari (2) dan (3) diperoleh $d_{\mathbb{H}^2}(p_1, p) = d_{\mathbb{H}^2}(\bar r_L(p_1), \bar r_L(p)) = d_{\mathbb{H}^2}(p_2, p)$.
@@ -69,7 +69,7 @@ $$H_{p_1,p_2} = \{\, p \in \mathbb{H}^2 \mid d_{\mathbb{H}^2}(p, p_1) = d_{\math
 
 <div class="proof-box">
 
-**Bukti Bagian II (Aturan Logika 2 — RAA).** <span class="sn">(7)</span>&nbsp;Andaikan, untuk memperoleh kontradiksi, ada $q = (c, d) \in H_{p_1,p_2}$ dengan $c \neq 0$.
+**Bukti Bagian II (RAA).** <span class="sn">(7)</span>&nbsp;Andaikan, untuk memperoleh kontradiksi, ada $q = (c, d) \in H_{p_1,p_2}$ dengan $c \neq 0$.
 <span class="sn">(8)</span>&nbsp;Karena isometri $\bar r_L$ menukar $p_1$ dan $p_2$, titik $\bar r_L(q)$ juga terletak di $H_{p_1,p_2}$, sehingga tanpa mengurangi keumuman $c > 0$.
 <span class="sn">(9)</span>&nbsp;Lintasan terpendek dari $p_1$ ($x < 0$) ke $q$ ($x > 0$) memotong $L$ di suatu titik $p'$, sehingga $d(p_1, q) = d(p_1, p') + d(p', q)$ menurut Teorema 4.9 dan Akibat 4.11.
 <span class="sn">(10)</span>&nbsp;Misalkan $q' = \bar r_L(q) = (-c, d)$.
@@ -156,7 +156,7 @@ $$f(\alpha) = \pi_y\big(I_{C_{\alpha,1}}(p_1)\big) - \pi_y\big(I_{C_{\alpha,1}}(
 
 **Kasus 2 ($p_1, p_2$ pada garis vertikal).** <span class="sn">(12)</span>&nbsp;Pilih inversi $I_1$ yang berpusat di sumbu-$x$ di luar garis itu; $I_1$ memetakan garis itu ke lingkaran berpusat di sumbu-$x$.
 <span class="sn">(13)</span>&nbsp;Terapkan Kasus 1 pada $I_1(p_1) \neq I_1(p_2)$, sehingga $\phi = t \circ I_{C_{\alpha_0,1}} \circ I_1$ memenuhi $C$.
-<span class="sn">(14)</span>&nbsp;Kedua kasus mencakup semua $p_1 \neq p_2$ ($x_1 \neq x_2$ atau $x_1 = x_2$), jadi lemma terbukti (Aturan Logika 11). <span class="qed">∎</span>
+<span class="sn">(14)</span>&nbsp;Kedua kasus mencakup semua $p_1 \neq p_2$ ($x_1 \neq x_2$ atau $x_1 = x_2$), jadi lemma terbukti. <span class="qed">∎</span>
 
 </div>
 
@@ -185,7 +185,7 @@ $$f(\alpha) = \pi_y\big(I_{C_{\alpha,1}}(p_1)\big) - \pi_y\big(I_{C_{\alpha,1}}(
 
 <div v-click class="proof-box">
 
-**Bukti (Aturan Logika 1 Greenberg).** <span class="sn">(1)</span>&nbsp;Menurut Lemma 4.15, ada $\phi \in \operatorname{Iso}(\mathbb{H}^2)$, komposisi inversi berpusat di sumbu-$x$ dan translasi horizontal, dengan $\phi(p_1) = (a, b)$ dan $\phi(p_2) = (-a, b)$.
+**Bukti.** <span class="sn">(1)</span>&nbsp;Menurut Lemma 4.15, ada $\phi \in \operatorname{Iso}(\mathbb{H}^2)$, komposisi inversi berpusat di sumbu-$x$ dan translasi horizontal, dengan $\phi(p_1) = (a, b)$ dan $\phi(p_2) = (-a, b)$.
 <span class="sn">(2)</span>&nbsp;Menurut Proposisi 4.14, $H_{\phi(p_1),\phi(p_2)}$ adalah sumbu-$y$ positif (jika $a < 0$, tukar kedua titik; himpunan ekuidistannya sama).
 <span class="sn">(3)</span>&nbsp;Karena isometri $\phi$ mengawetkan $d_{\mathbb{H}^2}$, Definisi 4.13 memberikan $\phi(H_{p_1,p_2}) = H_{\phi(p_1),\phi(p_2)}$.
 <span class="sn">(4)</span>&nbsp;Dari (2) dan (3) diperoleh $H_{p_1,p_2} = \phi^{-1}(\text{sumbu-}y)$.
