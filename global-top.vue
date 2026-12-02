@@ -2,11 +2,24 @@
 // Clickable slide number shown on every slide (except the title slide and print/export).
 // Click the number → it becomes an input: type a slide number + Enter to jump (Esc cancels).
 // ‹ › step one slide. Uses only the public useNav() API.
-import { computed, nextTick, ref } from 'vue'
+import { computed, nextTick, ref, watch } from 'vue'
 import { useNav } from '@slidev/client'
+import { thmLandedOn, thmReturnTo } from './components/lib/thm-nav'
 
 const { currentPage, total, prevSlide, nextSlide, go, isPrintMode } = useNav()
 const visible = computed(() => !isPrintMode.value && currentPage.value > 1)
+
+// "← Kembali" chip after a jump from a <ThmRef> citation; cleared once the reader moves on.
+const backTo = computed(() =>
+  !isPrintMode.value && thmReturnTo.value !== null && currentPage.value === thmLandedOn.value ? thmReturnTo.value : null)
+watch(currentPage, (p) => {
+  if (p !== thmLandedOn.value) thmReturnTo.value = thmLandedOn.value = null
+})
+function goBack() {
+  const n = thmReturnTo.value
+  thmReturnTo.value = thmLandedOn.value = null
+  if (n !== null) go(n)
+}
 
 const editing = ref(false)
 const draft = ref('')
@@ -30,6 +43,9 @@ function cancel() {
 </script>
 
 <template>
+  <button v-if="backTo !== null" class="back-pill" :title="`Kembali ke slide ${backTo}`" @click.stop="goBack">
+    ← Kembali ke slide {{ backTo }}
+  </button>
   <nav v-if="visible" class="page-pill" :class="{ editing }" aria-label="Navigasi slide" @keydown.stop>
     <button class="pp-step" :disabled="currentPage <= 1" title="Slide sebelumnya" @click="prevSlide()">‹</button>
     <input
@@ -54,6 +70,21 @@ function cancel() {
 </template>
 
 <style scoped>
+.back-pill {
+  position: absolute;
+  right: 118px;
+  bottom: 7px;
+  z-index: 40;
+  padding: 2px 10px;
+  border-radius: 999px;
+  background: #1565c0;
+  border: 0;
+  color: #fff;
+  font: 600 0.68rem/1.2 "Liberation Sans", "Noto Sans", system-ui, sans-serif;
+  cursor: pointer;
+  box-shadow: 0 1px 4px rgba(21, 101, 192, 0.35);
+}
+.back-pill:hover { background: #0d47a1; }
 .page-pill {
   position: absolute;
   right: 10px;

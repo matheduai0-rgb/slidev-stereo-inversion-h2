@@ -27,10 +27,12 @@ Bagian I–III berasal dari dek `slidev-week2-stereographic` dan `slidev-week3-p
 | `JxgSwap` | Lemma 4.17 | $I_{H}(p_1) = p_2$, $I_H$ isometri & involusi |
 | `JxgThreeInversions` | Teorema 4.20 | algoritma Lee: $\psi_3 = I_3 I_2 I_1 \phi = \mathrm{id}$; 0/1/2/3 inversi |
 | `JxgIsometryTiling` | Klasifikasi (09b) | $\phi = I_M \circ I_L$ rotasi / pergeseran paralel / translasi & inversi pada ubin $\{p,q\}$ (segitiga $(2,p,q)$ dua warna); snap simetri, $\lvert\mathrm{tr}\rvert$ |
+| `ThmRef` | semua rujukan | Tautan rujukan (lihat di bawah) |
 | `JxgOrthoCirclineImage` | Bayangan circline ⊥ sumbu-$x$ (h-04) | Empat kasus bayangan di bawah $I_{C_{q,r}}$ digambar dari rumus ($s = a - q_0$), ▶ $\rho \to \lvert s\rvert$ (lingkaran → garis), snap Kasus 1–4 & contoh Lemma 4.8, residu terhadap `invC` |
 
 Komponen Bagian I–III sama dengan dek Minggu 2 dan 3. `JxgPlaneAngle`, `JxgSphereAngle`, `JxgConformalityProof`, dan `JxgSphereReflectionInduced` dipertahankan di `components/` tetapi tidak dipakai di slide saat ini. Geometri: `lib/geom.ts` (bola, circline, sudut), `lib/hyp.ts` ($\mathbb{H}^2$, bisektor, inversi garis hiperbolik, Möbius), `lib/jxg.ts` (gaya GeoGebra).
 JSXGraph dipatok ke `1.10.1`; `vite.config.ts` memaksa pre-bundling JSXGraph agar `npm run dev` tidak blank.
+**Rujukan bertaut.** Setiap penyebutan *Teorema / Proposisi (Prop.) / Lemma / Akibat / Definisi / Contoh X.Y* otomatis menjadi tautan saat build (`setup/transformers.ts`); tidak perlu menulis apa pun di `pages/*.md`. Arahkan kursor → jendela kecil menampilkan pernyataannya (tanpa pindah slide); klik → lompat ke slide pernyataan, lalu tombol **← Kembali ke slide N** muncul di pojok kanan bawah. Pernyataan dicari di `setup/thm-registry.ts`: baris pertama yang *diawali* label tebal, mis. `**Teorema 4.16 (…).**` (diutamakan yang berada dalam `…-box`); isi pratinjau adalah kotak `…-box` yang memuatnya. Hasil yang dinyatakan tanpa label tebal dipetakan manual di `MANUAL` (mis. Teorema 3.5, Contoh 4.1–4.3). Judul slide, rumus, dan label pada slide pernyataannya sendiri tidak ditautkan.
 Nomor slide di pojok kanan bawah (`global-top.vue`) dapat diklik: ketik nomor + Enter untuk lompat (Esc batal); tombol ‹ › maju/mundur satu slide. Tidak tampil di slide judul maupun ekspor PDF.
 
 ---
