@@ -194,10 +194,13 @@ $$f(\alpha) = \pi_y\big(I_{C_{\alpha,1}}(p_1)\big) - \pi_y\big(I_{C_{\alpha,1}}(
 <div v-click class="proof-box">
 
 **Bukti.** <span class="sn">(1)</span>&nbsp;Menurut Lemma 4.15, ada $\phi \in \operatorname{Iso}(\mathbb{H}^2)$, komposisi inversi berpusat di sumbu-$x$ dan translasi horizontal, dengan $\phi(p_1) = (a, b)$ dan $\phi(p_2) = (-a, b)$.
+
 <span class="sn">(2)</span>&nbsp;Menurut Proposisi 4.14, $H_{\phi(p_1),\phi(p_2)}$ adalah sumbu-$y$ positif (jika $a < 0$, tukar kedua titik; himpunan ekuidistannya sama).
+
 <span class="sn">(3)</span>&nbsp;Karena isometri $\phi$ mengawetkan $d_{\mathbb{H}^2}$, Definisi 4.13 memberikan $\phi(H_{p_1,p_2}) = H_{\phi(p_1),\phi(p_2)}$.
 <span class="sn">(4)</span>&nbsp;Dari (2) dan (3) diperoleh $H_{p_1,p_2} = \phi^{-1}(\text{sumbu-}y)$.
-<span class="sn">(5)</span>&nbsp;Menurut Akibat 3.12, $\phi^{-1}$ memetakan circline ke circline dan mengawetkan sumbu-$x$ serta sudut ($90^\circ$ terhadap sumbu-$x$), sehingga $H_{p_1,p_2}$ adalah garis vertikal atau lingkaran yang ortogonal terhadap sumbu-$x$, yakni berpusat pada sumbu-$x$. <span class="qed">∎</span>
+
+<span class="sn">(5)</span>&nbsp;Menurut Proposisi A , $\phi^{-1}$ memetakan sumbu-$y$ ke sumbu-$y$ atau ke garis vertikal atau ke lingkaran yang berpusat di sumbu-$x$  sehingga $H_{p_1,p_2}$ adalah garis vertikal atau lingkaran berpusat pada sumbu-$x$. <span class="qed">∎</span>
 
 </div>
 

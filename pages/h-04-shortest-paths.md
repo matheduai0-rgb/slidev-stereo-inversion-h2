@@ -119,6 +119,8 @@ yakni **$A$ dan $D$ bertukar**.
 
 <div v-click class="thm-box">
 
+**Proposisi A. Hasil Peta Inversi**
+
 1. **Lingkaran** $(x-a)^2 + y^2 = \rho^2$ dengan $s^2 \neq \rho^2$ $\;\mapsto\;$ lingkaran berpusat $\Bigl(q_0 + \dfrac{r^2 s}{s^2-\rho^2},\, 0\Bigr)$, berjejari $\dfrac{r^2 \rho}{|s^2-\rho^2|}$.
 2. **Lingkaran melalui $q$** ($\rho = |s|$) $\;\mapsto\;$ **garis vertikal** $x = q_0 + \dfrac{r^2}{2s}$.
 3. **Garis vertikal** $x = a$ ($s \neq 0$) $\;\mapsto\;$ lingkaran melalui $q$, berpusat $\Bigl(q_0 + \dfrac{r^2}{2s},\, 0\Bigr)$, berjejari $\dfrac{r^2}{2|s|}$.
