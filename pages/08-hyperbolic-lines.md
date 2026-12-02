@@ -70,16 +70,22 @@ $$H_{p_1,p_2} = \{\, p \in \mathbb{H}^2 \mid d_{\mathbb{H}^2}(p, p_1) = d_{\math
 <div class="proof-box">
 
 **Bukti Bagian II (RAA).** <span class="sn">(7)</span>&nbsp;Andaikan, untuk memperoleh kontradiksi, ada $q = (c, d) \in H_{p_1,p_2}$ dengan $c \neq 0$.
-<span class="sn">(8)</span>&nbsp;Karena isometri $\bar r_L$ menukar $p_1$ dan $p_2$, titik $\bar r_L(q)$ juga terletak di $H_{p_1,p_2}$, sehingga tanpa mengurangi keumuman $c > 0$.
-<span class="sn">(9)</span>&nbsp;Lintasan terpendek dari $p_1$ ($x < 0$) ke $q$ ($x > 0$) memotong $L$ di suatu titik $p'$, sehingga $d(p_1, q) = d(p_1, p') + d(p', q)$ menurut Teorema 4.9 dan Akibat 4.11.
-<span class="sn">(10)</span>&nbsp;Misalkan $q' = \bar r_L(q) = (-c, d)$.
-<span class="sn">(11)</span>&nbsp;Maka $q' \neq p_1$, sebab $q' = p_1$ berarti $q = p_2$, padahal $p_2 \notin H_{p_1,p_2}$ karena $d(p_2, p_2) = 0 < d(p_2, p_1)$.
-<span class="sn">(12)</span>&nbsp;Menurut Teorema 4.9, lintasan terpendek dari $p_1$ ke $q'$ adalah segmen vertikal atau busur dengan koordinat-$x$ monoton, jadi seluruhnya di $x < 0$ dan tidak memuat $p' \in L$.
-<span class="sn">(13)</span>&nbsp;Akibatnya, ketaksamaan segitiga pada Akibat 4.11 bersifat ketat: $d(p_1, q') < d(p_1, p') + d(p', q')$.
-<span class="sn">(14)</span>&nbsp;Di lain pihak, $\bar r_L$ isometri yang menetapkan $p'$ dan $q \in H_{p_1,p_2}$, sehingga $d(p_1, q') = d(p_2, q) = d(p_1, q)$ (Definisi 4.13) dan $d(p', q) = d(p', q')$.
-<span class="sn">(15)</span>&nbsp;Dengan (9) diperoleh $d(p_1, q') = d(p_1, p') + d(p', q')$, yang bertentangan dengan (13).
-<span class="sn">(16)</span>&nbsp;Jadi pengandaian (7) salah, yakni $H_{p_1,p_2} \subset L$.
-<span class="sn">(17)</span>&nbsp;Bersama (6), terbukti $H_{p_1,p_2} = L$. <span class="qed">∎</span>
+
+<span class="sn">(8)</span>&nbsp;Karena isometri $\bar r_L$ menukar $p_1$ dan $p_2$, titik $q'=\bar r_L(q)$ juga terletak di $H_{p_1,p_2}$, sehingga tanpa mengurangi keumuman $c > 0$.
+
+<span class="sn">(9)</span>&nbsp;Lintasan terpendek $\Gamma$ dari $p_1$ ($x < 0$) ke $q$ ($x > 0$) memotong $L$ di suatu titik $p'$, sehingga $d(p_1, q) = d(p_1, p') + d(p', q)$ menurut Teorema 4.9 dan Akibat 4.11.
+
+<span class="sn">(10)</span>&nbsp; Menurut Teorema 4.9, lintasan terpendek dari $p_1$ ke $q'$ adalah segmen vertikal atau busur dengan koordinat-$x$ monoton, jadi seluruhnya di $x < 0$ dan tidak memuat $p' \in L$.
+
+<span class="sn">(11)</span>&nbsp;Dari langkah (10), ketaksamaan segitiga pada Akibat 4.11 bersifat ketat: $d(p_1, q') < d(p_1, p') + d(p', q')$.
+
+<span class="sn">(12)</span>&nbsp;Berdasarkan bukti bagian I, $p'\in H_{p_1,p_2}$ sehingga $d(p_1,p')=d(p_2,p')$ dan $d(p_1,q')<d(p_2,p')+d(p',q')$.
+
+<span class="sn">(13)</span>&nbsp; $\bar{r}_L(\Gamma)$ adalah lintasan terpendek dari $p_2$ ke $q'$  yang melewati $p'$ sehingga $d(p_2,p')+d(p',q')=d(p_2,q')$ dan $d(p_1,q') < d(p_2,q')$.
+
+<span class="sn">(14)</span>&nbsp;Definisi 4.13 dan langkah (8) mengakibatkan $d(p_2,q')=d(p_1,q')$ dan $d(p_1,q') < d(p_1,q')$
+
+<span class="sn">(15)</span>&nbsp;Kesimpulan di langkah (14) tidak mungkin terjadi, sehingga haruslah asumsi ada $q\in H_{p_1,p_2}\backslash L$ tidak mungkin. 
 
 </div>
 
@@ -127,7 +133,9 @@ $$H_{p_1,p_2} = \{\, p \in \mathbb{H}^2 \mid d_{\mathbb{H}^2}(p, p_1) = d_{\math
 <div v-click class="proof-box">
 
 **Bukti — Kasus 1 ($p_1, p_2$ pada lingkaran $\Gamma$ berpusat di sumbu-$x$).** <span class="sn">(1)</span>&nbsp;Tulis $p_i = (x_i, y_i)$, $\pi_y(p)$ untuk koordinat-$y$ dari $p$, dan $q_1 < q_2$ untuk titik potong $\Gamma$ dengan sumbu-$x$ (Gambar 4.8 Lee).
-<span class="sn">(2)</span>&nbsp;Karena $p_1 \neq p_2$ terletak pada setengah lingkaran yang sama, $x_1 \neq x_2$, sehingga dengan menukar nama bila perlu (tanda $a$ bebas) urutan sepanjang busur adalah $q_1, p_1, p_2, q_2$.
+
+<span class="sn">(2)</span>&nbsp;Karena $p_1 \neq p_2$ terletak pada setengah lingkaran yang sama, $x_1 \neq x_2$, sehingga dengan menukar nama bila perlu kita asumsikan  $q_1< x_1< x_2< q_2$.
+
 <span class="sn">(3)</span>&nbsp;Untuk $\alpha \in [q_1, q_2]$, Definisi 3.9 memberikan fungsi selisih ketinggian
 
 $$f(\alpha) = \pi_y\big(I_{C_{\alpha,1}}(p_1)\big) - \pi_y\big(I_{C_{\alpha,1}}(p_2)\big) = \frac{y_1}{(x_1 - \alpha)^2 + y_1^2} - \frac{y_2}{(x_2 - \alpha)^2 + y_2^2}.$$
