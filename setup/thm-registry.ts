@@ -15,6 +15,7 @@ export const KINDS = ['Teorema', 'Proposisi', 'Lemma', 'Akibat', 'Definisi', 'Co
 /** Label → a substring of the line that states it (first match in deck order). */
 const MANUAL: Record<string, string> = {
   'Teorema 3.5': '**Catatan (dikutip tanpa bukti).**',
+  'Proposisi Tukar Koefisien': '**Proposisi (Tukar Koefisien).**',
   'Contoh 4.1': '(Contoh 4.1, 4.2, 4.3 Lee)',
   'Contoh 4.2': '(Contoh 4.1, 4.2, 4.3 Lee)',
   'Contoh 4.3': '(Contoh 4.1, 4.2, 4.3 Lee)',
@@ -48,8 +49,12 @@ export function normaliseKind(kind: string): string {
   return kind === 'Prop.' ? 'Proposisi' : kind
 }
 
-const LABEL_LINE = new RegExp(`^\\*\\*(${KINDS.join('|')})\\s+\\d+\\.\\d+`)
-const KIND_NUM = new RegExp(`(?:(${KINDS.join('|')})\\s+)?(\\d+\\.\\d+)`, 'g')
+/** A single capital letter used as a label (`Proposisi A`), not the start of a word. */
+export const LETTER = '[A-Z](?![\\p{L}\\p{N}])'
+const LABEL_LINE = new RegExp(`^\\*\\*(${KINDS.join('|')})\\s+(?:\\d+\\.\\d+|${LETTER})`, 'u')
+// A number may inherit the kind before it (`Teorema 4.16 & 4.4`); a letter must follow
+// its kind directly, so words such as "Hasil Peta Inversi" are never read as labels.
+const KIND_NUM = new RegExp(`(?:(${KINDS.join('|')})\\s+)?(\\d+\\.\\d+)|(${KINDS.join('|')})\\s+(${LETTER})`, 'gu')
 
 /** Labels named in the bold head of a statement line, before any '(' (so
  *  `**Akibat 3.12 (… Teorema 4.20 …)**` registers only Akibat 3.12). */
@@ -58,6 +63,11 @@ function headLabels(line: string): string[] {
   const out: string[] = []
   let kind = ''
   for (const m of head.matchAll(KIND_NUM)) {
+    if (m[3]) {
+      kind = m[3]
+      out.push(`${kind} ${m[4]}`)
+      continue
+    }
     if (m[1]) kind = m[1]
     if (kind) out.push(`${kind} ${m[2]}`)
   }
